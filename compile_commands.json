@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "E:/RM/learn_RM/cpp",
+    "file": "main.cpp",
+    "command": "D:/mingw64/bin/g++.exe -std=gnu++20 -D_DEBUG -IE:/RM/learn_RM/cpp -c main.cpp -o main.o"
+  }
+]
