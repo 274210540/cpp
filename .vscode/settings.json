@@ -1,0 +1,22 @@
+{
+    // ===== clangd 语言服务器 =====
+    // 本机安装的 clangd（免 sudo，放在用户目录）
+    "clangd.path": "/home/fansheng/.local/bin/clangd",
+    "clangd.arguments": [
+        "--background-index",
+        "--clang-tidy"
+    ],
+
+    // ===== 解决与 Microsoft C/C++ 扩展的冲突 =====
+    // 关闭 cpptools 自带的 IntelliSense，代码补全 / 诊断 / 跳转全部交给 clangd
+    "C_Cpp.intelliSenseEngine": "disabled",
+
+    // ===== 保存时自动格式化 =====
+    "editor.formatOnSave": true,
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    },
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    }
+}
