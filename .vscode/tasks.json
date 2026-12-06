@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "g++ 编译当前项目",
+      "type": "shell",
+      "command": "D:/mingw64/bin/g++.exe",
+      "args": [
+        "-std=gnu++20",
+        "-g",
+        "-Wall",
+        "-Wextra",
+        "${fileDirname}\\*.cpp",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}.exe"
+      ],
+      "options": {
+        "cwd": "${fileDirname}",
+        "shell": {
+          "executable": "C:\\Windows\\System32\\cmd.exe",
+          "args": ["/d", "/c"]
+        }
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
