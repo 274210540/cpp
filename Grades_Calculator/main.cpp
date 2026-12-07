@@ -69,8 +69,11 @@ void swapStu(vector<Student> &s) {
 
 int main() {
   int N;
+
   cin >> N;
+
   vector<Student> s(N);
+
   for (int i = 0; i < N; i++) {
     cin >> s[i].number >> s[i].grade;
   }
