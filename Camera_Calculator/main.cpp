@@ -38,7 +38,9 @@ int main() {
   ColorCamera color_camera;
   DepthCamera depth_camera;
   feedFrame(color_camera);
+  feedFrame(color_camera);
   feedFrame(depth_camera);
+  color_camera.resetFrameCount();
   color_camera.getFrameCount();
   depth_camera.getFrameCount();
   return 0;
