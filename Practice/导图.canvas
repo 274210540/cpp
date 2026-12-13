@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"f9ddc40b27b4997f","x":-480,"y":745,"width":400,"height":200,"type":"file","file":"cpp/Practice/Pasted image 20261213093241.png"},
+		{"id":"26913a9492c696f3","x":-480,"y":560,"width":400,"height":175,"type":"file","file":"cpp/Practice/Pasted image 20261213093240.png"},
+		{"id":"0953cb5bca93a83b","x":-480,"y":960,"width":400,"height":246,"type":"file","file":"cpp/Practice/Pasted image 20261213093242.png"},
+		{"id":"ff317e876755d50e","x":-480,"y":320,"width":507,"height":189,"type":"file","file":"cpp/Practice/Pasted image 20261213093236.png"},
+		{"id":"e771bd7a6a8991f6","x":-480,"y":40,"width":400,"height":189,"type":"file","file":"cpp/Practice/Pasted image 20261213093243.png"},
+		{"id":"c03615c5e0f777ef","x":0,"y":80,"width":400,"height":220,"type":"text","text":"类：\n1. 电池类：\n\t\t能源消耗，记录\n2. 台灯类：\n\t\t开关状态\n\t\t亮度"},
+		{"id":"4ab37262f42269ab","x":120,"y":315,"width":460,"height":200,"type":"text","text":"函数：\n1. 开启关闭函数（台灯）\n2. 运行状态查询函数（台灯）\n3. 能源消耗（持续？怎么做到，电池）\n4. 剩余能量查询（电池）"}
+	],
+	"edges":[
+		{"id":"f8762e94ddb158d6","fromNode":"ff317e876755d50e","fromSide":"top","toNode":"c03615c5e0f777ef","toSide":"left"},
+		{"id":"8eb9fddcb7ebd9fe","fromNode":"ff317e876755d50e","fromSide":"right","toNode":"4ab37262f42269ab","toSide":"left"}
+	]
+}
